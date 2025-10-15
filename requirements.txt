@@ -1,0 +1,21 @@
+# YOLOv8 for face detection
+ultralytics>=8.0.0
+
+# PyTorch (CPU or GPU)
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Video processing and arrays
+opencv-python>=4.7.0
+numpy>=1.24.0
+
+# Face recognition / embeddings
+facenet-pytorch>=2.5.2
+scikit-learn>=1.3.0
+
+# Tracker (SORT) dependencies
+filterpy>=1.4.5
+
+# Optional utilities
+tqdm>=4.65.0  # progress bars

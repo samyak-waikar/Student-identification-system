@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+.env/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# Temporary / data files
+*.log
+*.tmp
+*.bak
+.DS_Store
+
+# Model or embedding files
+*.pt
+*.pth
+*.npy
+*.npz
+
+# Face data
+data/known_faces/
